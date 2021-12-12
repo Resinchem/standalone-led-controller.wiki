@@ -34,4 +34,4 @@ Click the install button and watch the output window.  The MAC address of the bo
 
 ![INSTALL-PICTURE03](https://user-images.githubusercontent.com/55962781/145665435-52ad26b7-86a3-45ed-88d6-908688cab547.jpg)
 
-When the installation is complete, you will need to unplug and plug the USB cable back in to reset the board and remove it from bootloader (upload) mode.  You can now proceed with completing the WiFi onboarding and setting other options.  See the Setup and Installation section of the wiki.
+When the installation is complete, you will need to unplug and plug the USB cable back in to reset the board and remove it from bootloader (upload) mode.  You can now proceed with completing the WiFi onboarding and setting other options.  See the [First Time Setup](https://github.com/Resinchem/standalone-led-controller/wiki/03-First-Time-Setup) section of the wiki.

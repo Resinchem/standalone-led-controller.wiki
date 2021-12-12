@@ -9,7 +9,7 @@ Use your phone, tablet or laptop to connect to this local AP.  If asked if you w
 
 ### The Settings and Option Screens
 
-![SETUP-PICTURE02](https://user-images.githubusercontent.com/55962781/145665282-3f689d23-ed2c-4a52-9207-4e376e950872.jpg)
+![SETUP-PICTURE02_cropped](https://user-images.githubusercontent.com/55962781/145701412-c4397461-624b-40fc-9c93-5b057ed9c919.jpg)
 
 The first step is to join the controller to your wifi network.  You may select the first option (Configure Wifi) which will perform a scan of all wifi networks in the area.  This could take up to 30-60 seconds, so be patient.  If you want to skip the scan and enter your wifi SSID manually, select the second option (Configure Wifi no scan). 
 
@@ -31,7 +31,7 @@ For the LED Red, Green and Blue values, at least one must be greater than zero (
 
 After you have entered all values, tap the save button.  Your values are written to the controller and the following screen will display if successful:
 
-![SETUP-PICTURE04](https://user-images.githubusercontent.com/55962781/145665302-5c53fe35-ba28-47b6-af25-1f520d7afa51.jpg)
+![SETUP-PICTURE04_cropped](https://user-images.githubusercontent.com/55962781/145701362-e5ca9581-3a1a-4703-8520-807c2fe5c251.jpg)
 
 At this point, the controller will reboot and attempt to join your wifi network.  If it fails, it will once again broadcast the ESPxxxxxx network.  Rejoin this network, carefully check that your wifi network password was entered correctly and try again.
 

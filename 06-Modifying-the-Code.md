@@ -8,7 +8,7 @@ If you make significant improvements to the firmware (especially the ability to 
 
 The biggest features I'd like to add (these are already on my list as mentioned elsewhere, so you do not need to submit a request):
 
-* Ability to change options without a full reset/onboard process
+* ~~Ability to change options without a full reset/onboard process~~ **Completed in v0.30**
 * Ability to select a .bin file from a web interface and update OTA
 * Brightess limiter based on the entered amps of the power supply
 * Possible addition of some very basic effects (but I do not want to try to recreate [WLED](https://kno.wled.ge/), so don't ask!)

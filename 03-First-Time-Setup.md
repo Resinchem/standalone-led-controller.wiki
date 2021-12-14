@@ -1,7 +1,7 @@
 The following describes the process to follow immediately after firmware installation, or anytime the board is reset to change options.
 
 ### Joining the ESP AP
-When the board is powered up for the first time after installation, or the reset command has been issued, the board will broadcast a local access point called ESPxxxxxx (where xxxxxx represents the last seven characters of the board's MAC address.
+When the board is powered up for the first time after installation, or the reset command has been issued, the board will broadcast a local access point called ESPxxxxxx (where xxxxxx represents the last seven characters of the board's MAC address).
 
 ![SETUP-PICTURE01](https://user-images.githubusercontent.com/55962781/145665266-89b79f19-7c4a-45dd-99bf-6ff6ae0a1096.jpg)
 

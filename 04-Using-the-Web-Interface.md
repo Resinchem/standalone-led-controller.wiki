@@ -26,7 +26,7 @@ If you need to restart or reboot the controller, you can do so by clicking the '
 After the restart completes (indicated by the LEDs turning blue for about 2 seconds), you can use the link on the restart confirmation page to return to the original settings page.
 
 ### Resetting the Controller
-**WARNING** If you reset the controller, the settings, including your WiFi information, are reset.  You will have to onboard the controller again, following steps outlined in the [First Time Setup](https://github.com/Resinchem/standalone-led-controller/wiki/03-First-Time-Setup).  Currently, this is the only way to permanently change the boot defaults.  There is no warning when you click the 'Reset' button... the restart occurs immediately.  But a confirmation page will let you know that the reset is occurring:
+**WARNING** If you reset the controller, the settings, including your WiFi information, are reset.  You will have to onboard the controller again, following steps outlined in the [First Time Setup](https://github.com/Resinchem/standalone-led-controller/wiki/03-First-Time-Setup).  There is no warning when you click the 'Reset' button... the restart occurs immediately.  But a confirmation page will let you know that the reset is occurring:
 
 ![New_Web_Reset](https://user-images.githubusercontent.com/55962781/145735453-1ec6da44-8912-433b-abc1-7a9294eafd0e.jpg)
 

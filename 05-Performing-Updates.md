@@ -1,3 +1,17 @@
+### Versions 0.40 and later
+Starting with version 0.40, you can now upload firmware versions (.bin) via the web interface over-the-air, meaning you do not need to connect to the controller or disconnect it from the power supply.  Use the 'Firmware Upgrade' button on the main settings page to get to the firmware upgraded page:
+
+![v40_Web_Firmware_Upgrade](https://user-images.githubusercontent.com/55962781/146094148-3964684f-9a4f-4ebe-bc80-8ce980d11301.jpg)
+
+You will need to download the desired .bin file from the [Releases](https://github.com/Resinchem/standalone-led-controller/releases) and save to the local machine.  Use the "Select File" button to choose the downloaded .bin file.  Then click the 'Update Firmware' button.
+
+**Please be patient!**  Do not refresh or navigate away from the current page. The firmware will first upload to the controller.  When this step is complete, a brief success message will be shown and the controller will reboot and apply the new firmware.  The process will be complete when the LEDs flash blue briefly and the main settings page is displayed.  You should see the new version number listed at the bottom of the settings page.
+
+
+### Versions prior to 0.40
+
+Prior to version 0.40 and later, the ability to update the firmware was not available via the web browser.  The following methods were available (and will be needed to upgrade to v0.40):
+
 There are currently two separate methods of applying updates to the controller.  They are very distinct, as one uses the compiled .bin file but requires the controller be connected to a computer to upload.  The other method can be done over-the-air without accessing the controller, but currently requires the use of the Arduino IDE (free) and use of the source code. Both methods are described below:
 
 **Updating using the compiled .bin file and USB cable**

@@ -7,6 +7,8 @@ You will need to download the desired .bin file from the [Releases](https://gith
 
 **Please be patient!**  Do not refresh or navigate away from the current page. The firmware will first upload to the controller.  When this step is complete, a brief success message will be shown and the controller will reboot and apply the new firmware.  The process will be complete when the LEDs flash blue briefly and the main settings page is displayed.  You should see the new version number listed at the bottom of the settings page.
 
+### Downgrading
+It is possible to use the firmware update process to install a prior version.  Just note that if you install a version prior to 0.40, you will lose the ability to load new firmware via the browser and will need to revert back to the USB/Flasher or Arduino IDE method for future uploads as described below.
 
 ### Versions prior to 0.40
 

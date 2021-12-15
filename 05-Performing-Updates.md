@@ -1,5 +1,5 @@
 ### Versions 0.40 and later
-Starting with version 0.40, you can now upload firmware versions (.bin) via the web interface over-the-air, meaning you do not need to connect to the controller or disconnect it from the power supply.  Use the 'Firmware Upgrade' button on the main settings page to get to the firmware upgraded page:
+Starting with version 0.40, you can now upload firmware versions (.bin) via the web interface over-the-air, meaning you do not need to connect to the controller or disconnect it from the power supply.  Use the 'Firmware Upgrade' button on the main settings page to get to the firmware update page:
 
 ![v40_Web_Firmware_Upgrade](https://user-images.githubusercontent.com/55962781/146094148-3964684f-9a4f-4ebe-bc80-8ce980d11301.jpg)
 

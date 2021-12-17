@@ -11,4 +11,4 @@ The biggest features I'd like to add (these are already on my list, so you do no
 * ~~Ability to change options without a full reset/onboard process~~ **Completed in v0.30**
 * ~~Ability to select a .bin file from a web interface and update OTA~~ **Completed in v0.40**
 * Brightness limiter based on the entered amps of the power supply
-* Possible addition of some very basic effects (but I do not want to try to recreate [WLED](https://kno.wled.ge/), so don't ask!)
+* ~~Possible addition of some very basic effects~~ (but I do not want to try to recreate [WLED](https://kno.wled.ge/), so don't ask!) **Completed in v0.45**

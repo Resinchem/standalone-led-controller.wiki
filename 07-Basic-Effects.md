@@ -7,7 +7,7 @@ Effect Name | General Description
 ------------|--------------------
 Solid | (Default) All LED pixels turn on at the same time
 Chase | LEDs turn on sequentially, starting at the beginning of the LED strip to the end of the strip
-Chase-Reverse | LEDs turn on sequentially, starting at the end of the LED strip and lighing in reverse to the starting
+Chase-Reverse | LEDs turn on sequentially, starting at the end of the LED strip and lighing in reverse to the start
 In-Out | LEDs light from the middle of the strip outward to the beginning and end of the strip
 2-Segment | This is the only effect that uses two colors (Motion 1 color AND Motion 2 color).  One color starts at one end of the strip and the other color at the other end.  They meet and cross in the middle.
 

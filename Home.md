@@ -2,7 +2,7 @@
 
 This repository contains the code for a basic ESP8266 controller that will turn on a strip of LED lights, based on motion from one or two different motion detectors.  Two detectors might be used in a situation such as stairs, where you want the lights to come on whether there is motion at the top or bottom of the stairs.  After a user-defined time, the lights will automatically turn off until motion is detected again.
 
-This is a very basic version.  It does not offer various lighting effects, palettes or other features like [WLED](https://kno.wled.ge/).  However, in addition to adding activation via motion, it does allow you to select the color and brightness of the LEDs.
+This is a very basic version.  It only contains a few simple lighting effects, and does not offer palettes, segments or other advanced features like [WLED](https://kno.wled.ge/).  However, in addition to adding activation via motion, it does allow you to select a basic effect, color and brightness of the LEDs.  Each motion detector can have its own effect and color.
 
 It also has the advantage of being completely standalone.  No automation platform, hub, or anything other than local wifi is required for functionality.  
 

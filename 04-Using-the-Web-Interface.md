@@ -1,19 +1,23 @@
-Starting with releases 0.30 and later, if you know the IP address of the controller (if not, use your router to find it), you can enter the IP address in your browser to access the settings and command page.  Prior to version 0.30, you had to issue a /reset command and onboard the controller again.  See the notes at the bottom of the page for information on versions prior to 0.40 
+Starting with releases 0.30 and later, if you know the IP address of the controller (if not, use your router to find it), you can enter the IP address in your browser to access the settings and command page.  Prior to version 0.30, you had to issue a /reset command and onboard the controller again.  See the notes at the bottom of the page for information on versions prior to 0.45
 
 ### Current Limitations and Notices
-
-The settings page always loads with the current boot defaults.  Even if you make changes, when you return to this page, the defaults will be shown even if they were changed for the current session.
 
 Changes to the settings via the web interface are valid for the _current running session_ unless you check the box to save the current settings as the new boot defaults.  If the controller is restarted, loses power, etc. the default boot options will be loaded upon restart.  To permanently change the default boot options, assure you check the box.  The controller will reboot and the current settings will be saved as the new defaults.
 
 ### The Settings and Controls Page
 Simply enter your controller's IP address (e.g. `192.168.1.244`) in a browser that is on the same WiFi network as your controller.
 
-![v40_Web_Settings](https://user-images.githubusercontent.com/55962781/146093521-33774960-2427-46a9-8069-febdb0a5c37a.jpg)
+![v45_Web_Settings](https://user-images.githubusercontent.com/55962781/146488097-b8ad6419-7ff0-4ee4-9d3d-daa25536a690.jpg)
 
-Remember that this page always loads the _default boot options_ and **not** the current settings if they have been changed.  However, you may update any of the values on the page and when you click the submit button, the changes will be applied.  The LEDs will flash for approximately 2 seconds to show you the new settings and to confirm the changes were saved.  A confirmation page will also be shown with the new values. As a general rule, you will leave the save checkbox unchecked while you try different settings.  Once you have the settings you want to save as your new default values, check the box and click the update button to save these as the new default boot settings.
+You may make changes to any values on this page and test them prior to writing the changes to the flash memory and making them the new defaults by leaving the 'Save all settings as new boot defaults' unchecked..  For example, you can try different colors and effects until you find a combination you like.  Each time you click the Update button (with the checkbox empty), the lights will briefly flash with the Motion 1 settings and then display the result page so that you know the new settings are temporarily in place.  See the note below if you change the number of motion detectors in use.
 
-![New_Web_Settings_updated](https://user-images.githubusercontent.com/55962781/145734918-b6e897ea-99bf-43bd-806b-f3e64642423a.jpg)
+![v45_Web_Settings_Update_NoBoot](https://user-images.githubusercontent.com/55962781/146489447-49595132-4e90-4d6e-859c-50f6d5a48480.jpg)
+
+Once you have settings that you'd like to keep, simply check the checkbox and click 'Update'.  The settings will be written to the flash memory and the controller will reboot to load these new defaults.
+
+**Using different colors and effects for each motion detector**
+Starting with v0.45, you can specify a different set of colors and effect for each motion detector.  Whichever motion detector fires from motion, that particular motion detector's settings will be used for the LED strip.  This allows for some unique applications.  For example, if used on stairs, you can have the lights chase "up" the stairs if motion is detected by the motion detector at the bottom of the stairs and then chase-reverse "down" the stairs if motion is detected at the top.  See the wiki section on motion effects for brief descriptions of the current effects.
+
 
 ### Changing the number of Motion Detectors
 If you change the number of motion detectors (PIRs), assure your installation matches the settings.  If you set the number of PIRs to 2, but only have a single PIR connected, the LED lights will come on and remain on.  In addition, if you are using only one motion detector, assure it is connected to pin D5 (GPIO14).  The second detector, if used, should be connected to pin D6 (GPIO12).  If you need or want to use different pins, you will need to download the source code, modify and compile your own version.
@@ -36,6 +40,9 @@ Starting with v0.40, new versions of the firmware (.bin files) can be uploaded v
 ![v40_Web_Firmware_Upgrade](https://user-images.githubusercontent.com/55962781/146094148-3964684f-9a4f-4ebe-bc80-8ce980d11301.jpg)
 
 See the wiki section on [Peforming Updates](https://github.com/Resinchem/standalone-led-controller/wiki/05-Performing-Updates) for more information on updating and upgrading the firmware via the browser or other manual options.
+
+### Versions prior to 0.45
+The settings page always loads with the current boot defaults. Even if you make changes, when you return to this page, the defaults will be shown even if they were changed for the current session. This version also only contains a single color selection and no effects.
 
 ### Versions prior to 0.40
 Versions 0.3x did not have the option to update the default boot settings.  For these versions, it was necessary to perform a full reset and complete the first time setup again.  The values entered during the intital setup became the default boot settings and could not be updated via the web interface.

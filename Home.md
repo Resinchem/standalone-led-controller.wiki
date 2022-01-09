@@ -1,4 +1,4 @@
-### A basic controller for motion-activated LED strips (WS2912b)
+### A basic controller for motion-activated LED strips (WS2812b)
 
 This repository contains the code for a basic ESP8266 controller that will turn on a strip of LED lights, based on motion from one or two different motion detectors.  Two detectors might be used in a situation such as stairs, where you want the lights to come on whether there is motion at the top or bottom of the stairs.  After a user-defined time, the lights will automatically turn off until motion is detected again.
 

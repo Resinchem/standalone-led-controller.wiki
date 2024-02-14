@@ -23,9 +23,11 @@ Option | Valid Values | Description
 -------|--------------|------------
 Number of PIRs| 1-2 | The number of motion detectors used in your build. Must be 1 or 2.
 Number of LEDs | 1-600 | The total number of LED pixels in your install.  Currently limited to 600 max.
-LED on time | 1-n | The total time, in seconds, that you wish the lights to remain on after motion detection before they turn off again.
+LED on time | 1-n | The total time, in seconds, that you wish the lights to remain on after motion detection _clears_ before they turn off again.
 LED Brightness | 1-255 | The brightness level of the LEDs.  Note that very low values may not be detectable and they may appear off.
 LED RGB | 0-255 | These are the combination of red, green and blue values for your LEDs. 
+
+Note that the LED on time is the number of seconds that the LEDs will remain lit after the motion detection clears and resets to no motion.  This could be anywhere from 5-30+ seconds depending on the motion detector (the ones used in this project reset after approximately 5 seconds).  The LEDs will remain on for the number of seconds entered **_after_** the detector reports no motion and resets, not from the actual time when the LEDs first turn on.
 
 For the LED Red, Green and Blue values, at least one must be greater than zero (or the lights will not illuminate).  If you wish the lights to be white, enter 255 for all three values.  For something like pure green, you would enter R:0 G:255 B:0.  If you need assistance with selecting a color, search for RGB color wheel.  On these sites, you can click a color wheel for desired color and they will give you the corresponding (R)ed, (G)reen and (B)lue values for that color.
 

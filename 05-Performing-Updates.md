@@ -5,10 +5,14 @@ Starting with version 0.40, you can now upload firmware versions (.bin) via the 
 
 You will need to download the desired .bin file from the [Releases](https://github.com/Resinchem/standalone-led-controller/releases) and save to the local machine.  Use the "Select File" button to choose the downloaded .bin file.  Then click the 'Update Firmware' button.
 
-**Please be patient!**  Do not refresh or navigate away from the current page. The firmware will first upload to the controller.  When this step is complete, a brief success message will be shown and the controller will reboot and apply the new firmware.  The process will be complete when the LEDs flash blue briefly and the main settings page is displayed.  You should see the new version number listed at the bottom of the settings page.
+**Please be patient!**  Do not refresh or navigate away from the current page. The firmware will first upload to the controller.  When this step is complete, a brief success message will be shown and the controller will reboot and apply the new firmware.  The process will be complete when the LEDs briefly flash blue, followed by red/green and the main settings page is displayed.  You should see the new version number listed at the bottom of the settings page.
 
 ### Downgrading
 It is possible to use the firmware update process to install a prior version.  Just note that if you install a version prior to 0.40, you will lose the ability to load new firmware via the browser and will need to revert back to the USB/Flasher or Arduino IDE method for future uploads as described below.
+
+### Versions prior to 0.46
+
+Version 0.46 added a new device name to the configuration.  This device name will be lost and revert back to using ESPxxxxxx as a host name.  This may have implications within your network environment, especially if using more than on Motion LED device on your network.
 
 ### Versions prior to 0.40
 
@@ -26,12 +30,18 @@ The big disadvantage is that this update method requires that you connect the co
 
 Never power your controller from the power supply and the USB connection at the same time.  This will almost surely damage the controller and could possibly damage your computer.  Once connected to your computer via USB cable, just follow the instructions found under Initial Installation in this wiki.  After updating and disconnecting the USB cable, you can connect or power up the power supply again.
 
-**Updating Over-the-Air (OTA)**
+### Updating Over-the-Air (OTA) via Arduino IDE
 
 This method's advantage is that you do not need to physically access the controller, nor disconnect it from the power supply, as the update will occur over the wifi network.
 
-The disadvantage is that your currently cannot use the compiled bin file or a flashing application like NodeMCU Pyflasher.  Instead, you will need to download the source code (or the .ino file) and use the [Arduino IDE](https://www.arduino.cc/en/software) (free download) or similar application like PlatformIO to compile and upload the .ino source file.
+The disadvantage is that your currently cannot use the compiled bin file or a flashing application like NodeMCU Pyflasher.  Instead, you will need to download the source code (or the .ino file) and use the [Arduino IDE](https://www.arduino.cc/en/software) (free download) or similar application like PlatformIO to compile and upload the .ino source file.  You will need to assure you have all the proper boards and libraries installed for the firmware.
 
-By default (unless you modify the code), the port broadcast for OTA updates is "standaloneOTA".  For a step-by-step guide on performing the OTA update, please see [this article](https://github.com/Resinchem/YouTube-to-HomeAssistant/wiki/OTA-Updates) from the wiki in another one of my repositories.  The process is identical, except for the host/port name as indicated above.
+By default (unless you modify the code), the port broadcast for OTA updates is the device name + 'OTA'  (prior to v0.46, this was always "standaloneOTA").  For a step-by-step guide on performing the OTA update, please see [this article](https://github.com/Resinchem/YouTube-to-HomeAssistant/wiki/OTA-Updates) from the wiki in another one of my repositories.  The process is identical, except for the host/port name as indicated above.
+
+You initiate an Arudino OTA update on the device by entering the IP_address/otaupdate command in the browser (e.g. 192.168.1.194/otaupdate).  The LEDs will illuminate in an alternative red/green pattern to indicate it is ready to receive the update.
+
+![OTAUpdate_Cropped](https://user-images.githubusercontent.com/55962781/202853242-3d27ec36-029d-4d1d-89b1-e72b6765daa6.png)
+
+If the controller does not begin receiving data withing approximately 20 seconds, it will exist OTA, the LEDs will turn off and it will return to normal operation.  For this reason, you should be ready to transmit the OTA update as soon as the system indicates is is ready to receive.
 
 Regardless of the method used, unless it is noted in the release notes, your wifi and other settings will not be overwritten by the update and you should not need to complete the onboarding/settings process again.

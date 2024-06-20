@@ -6,6 +6,6 @@ This is a very basic version.  It only contains a few simple lighting effects, a
 
 It also has the advantage of being completely standalone.  No automation platform, hub, or anything other than local wifi is required for functionality.  
 
-For instructions on building and wiring the controller, you may watch on overview video on [YouTube](https://youtu.be/b4s_VEtVWY4) or find full instructions and diagrams on the related blog article [Simple Motion-Activated LED Light Strip Controller](https://resinchemtech.blogspot.com/2021/12/simple-motion-activated-led-light-strip.html)
+For instructions on building and wiring the controller, you may watch on overview video on [YouTube](https://youtu.be/b4s_VEtVWY4) or find full instructions and diagrams on the related blog article [Simple Motion-Activated LED Light Strip Controller](https://resinchemtech.blogspot.com/2021/12/standalone-led-controller.html)
 
 See the other items in this wiki for more details on installing and configuring the firmware for your controller.
